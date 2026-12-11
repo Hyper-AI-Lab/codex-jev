@@ -27,7 +27,7 @@
   "devDependencies": {
     "@modelcontextprotocol/sdk": "1.30.0",
     "esbuild": "0.28.2",
-    "eslint": "10.11.0",
+    "eslint": "10.16.0",
     "zod": "4.6.5"
   }
 }
